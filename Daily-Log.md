@@ -1,4 +1,4 @@
-# 작업 일지 기록
+# Nodejs 3주 프로젝트 작업 일지
 By [bitkunst](https://github.com/bitkunst) , [hb707](https://github.com/hb707) , [Hongjongnam](https://github.com/Hongjongnam)
 
 
