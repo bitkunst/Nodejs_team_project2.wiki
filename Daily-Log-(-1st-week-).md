@@ -14,7 +14,7 @@ By [bitkunst](https://github.com/bitkunst) , [hb707](https://github.com/hb707) ,
 
 **👌금일 작업 내용👌**
 - DB table 생성
-- 클라이언트와 서버 webSocket 연결> 
+- 클라이언트와 서버 webSocket 연결
 
 **☝내일 할 일☝**
 - 채팅 화면 html 만들기
