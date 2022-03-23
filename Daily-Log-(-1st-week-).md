@@ -44,9 +44,12 @@ By [bitkunst](https://github.com/bitkunst) , [hb707](https://github.com/hb707) ,
 
 **✍작업 중✍**
 - html (nunjucks문법 추가해야 함)
-- 라우터 분리
+
+**☝내일 할 일☝**
+- html 끝내기
+- back / front 라우터 분리
 
 **😵발생 이슈😵**
-- 시간 부족 이슈,,
+- 시간 부족 이슈
 
  
