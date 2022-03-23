@@ -1,12 +1,12 @@
 # Nodejs 3주 프로젝트 작업 일지
-By [bitkunst](https://github.com/bitkunst) , [hb707](https://github.com/hb707) , [Hongjongnam](https://github.com/Hongjongnam)
+_**By [bitkunst](https://github.com/bitkunst) , [hb707](https://github.com/hb707) , [Hongjongnam](https://github.com/Hongjongnam)**_
 
 
 ## 2022.03.21 (1일차)
 > 전체 팀 회의 
 
 역할분담 , 라우터 분리 , DB 스키마 기초 작업
-<br/><br/>
+
 <br/><br/>
 
 ## 2022.03.22 (2일차)
@@ -51,5 +51,44 @@ By [bitkunst](https://github.com/bitkunst) , [hb707](https://github.com/hb707) ,
 
 **😵발생 이슈😵**
 - 시간 부족 이슈
+
+<br/><br/>
+
+## 2022.03.23 (3일차)
+> bitkunst (재원)
+
+**👌금일 작업 내용👌**
+- 채팅 기능 구현
+- 간단한 채팅 html 제작
+
+**☝내일 할 일☝**
+- 채팅 화면 만들기 (가능하면 css까지..)
+<br/><br/>
+
+> hb707 (빈)
+
+**👌금일 작업 내용👌**
+- board/main/view 페이지의 댓글 html 작성 : 근데 이거 나중에 많이 뜯어고쳐야될듯.
+- 백엔드 라우터 분리
+
+**✍작업 중✍**
+- board/notice/list - ajax, 페이징 구현 스크립트 작성중
+
+**☝내일 할 일☝**
+- notice/list 페이지 기능 완성
+- notice/list 대충 css 넣어서 화면 구성 확인
+- notice/view 페이지 - 가능하면 끝낼 수 있도록
+<br/><br/>
+
+> HongJongNam (종남)
+
+**👌금일 작업 내용👌**
+- 회원가입 폼체크, 필수입력사항에 대한 코딩 공부
+- 라우터 분리
+
+**☝내일 할 일☝**
+- jwt토큰 도전
+
+
 
  
